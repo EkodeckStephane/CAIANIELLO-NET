@@ -39,6 +39,7 @@ jobs:
           python experiments/check_merge_theorem.py
           python experiments/targeted.py intersection
           cp generated/merge_traces.json generated/targeted/
+          python experiments/verify_targeted_nist.py
           (cd generated/targeted && sha256sum -c ../../results/targeted/S2_EXPECTED.sha256)
       - name: Publish only hash-matched outputs
         run: |

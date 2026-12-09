@@ -158,7 +158,7 @@ The primary eight-round construction remains unchanged. The following post hoc d
 
 The targeted double-perturbation screening is finite. NIST flag dependence limits the interpretation of the reference tail. The temporal factorial study characterizes the profile rather than selecting a replacement.
 
-See [S2 protocol](results/targeted/PROTOCOL.md), [frozen result fingerprints](results/targeted/S2_EXPECTED.sha256), [targeted script](experiments/targeted.py), and [reproduction instructions](docs/REPRODUCE.md#targeted-supplementary-diagnostics). The diagnostic workflow checks all eight JSON outputs against the frozen S2 fingerprints before publishing them. The original versioned release and its DOI are retained; a new archival release will follow the editorial process.
+See [S2 protocol](results/targeted/PROTOCOL.md), [frozen result fingerprints](results/targeted/S2_EXPECTED.sha256), [targeted script](experiments/targeted.py), and [reproduction instructions](docs/REPRODUCE.md#targeted-supplementary-diagnostics). The diagnostic workflow checks seven deterministic JSON outputs byte-for-byte and verifies the NIST expectation counts exactly and floating-point quantities within absolute tolerance 1e-12. The original NIST JSON is preserved and the independently replayed values are published separately; all eight original S2 fingerprints are checked before publication. The original versioned release and its DOI are retained; a new archival release will follow the editorial process.
 
 ## Repository map
 

@@ -90,7 +90,8 @@ The pair-set intersection uses the original trajectory audit. With full SAC and 
 python experiments/check_merge_theorem.py
 python experiments/targeted.py intersection
 cp generated/merge_traces.json generated/targeted/
+python experiments/verify_targeted_nist.py
 (cd generated/targeted && sha256sum -c ../../results/targeted/S2_EXPECTED.sha256)
 ```
 
-All eight JSON results are checked against the frozen supplementary-data fingerprints. The protocol is in `results/targeted/PROTOCOL.md`. The `targeted-diagnostics.yml` workflow performs a guarded publication on main after successful checks; it does not create a release or move a tag.
+Seven deterministic JSON results must agree byte-for-byte. For the NIST expectation the counts must agree exactly and floating-point values within absolute tolerance 1e-12, accounting for library/platform arithmetic. The original NIST expectation file is then copied into the output set for the eight-file fingerprint check, while the independently replayed values are preserved separately. The protocol is in `results/targeted/PROTOCOL.md`. The `targeted-diagnostics.yml` workflow performs a guarded publication on main after successful checks; it does not create a release or move a tag.
