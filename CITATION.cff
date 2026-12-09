@@ -1,11 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the versioned research software release when available."
+message: "Please cite this versioned research software release; use its version-specific Zenodo DOI when available."
 title: "CAIANIELLO-NET: A Reproducible Binary Recurrent Neural Architecture for Exploratory Keyed Compression"
 type: software
+license: MIT
 version: "1.0.0"
 authors:
   - family-names: Ekodeck
     given-names: Stéphane Gaël R.
+url: "https://github.com/EkodeckStephane/CAIANIELLO-NET/releases/tag/v1.0.0"
 repository-code: "https://github.com/EkodeckStephane/CAIANIELLO-NET"
 keywords:
   - binary recurrent neural networks

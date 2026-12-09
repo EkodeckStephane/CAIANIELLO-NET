@@ -10,6 +10,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - run: sha256sum -c MANIFEST.sha256
       - run: pip install -r requirements.txt
       - run: python tests/test_vectors.py -v
       - run: g++ -O3 -std=c++17 -shared -fPIC experiments/engine.cpp -o experiments/engine.so
