@@ -16,6 +16,7 @@ Research software and reproducibility package for CAIANIELLO-NET, version 1.0.0.
 - [Scientific contributions](#scientific-contributions)
 - [Experimental design](#experimental-design)
 - [Principal results](#principal-results)
+- [Targeted supplementary analyses](#targeted-supplementary-analyses-current-manuscript)
 - [Repository map](#repository-map)
 - [Installation and quick start](#installation-and-quick-start)
 - [Full reproduction](#full-reproduction)
@@ -141,6 +142,23 @@ Four separate fixed-key streams contain 400 sequences of one million bits in tot
 | Individual decision disagreements at alpha = 0.01 | 0 |
 
 The two implementations differ numerically for overlapping-template probabilities. Random-excursions applicability is handled separately. The flags are reported in full, accounting for the number of assessments and nominal thresholds. These results describe output statistics and support reproducibility; cryptographic security requires separate analysis. See [official summary](results/nist/summary_official.json) and [all per-subtest results](results/nist/per_subtest_official.csv).
+
+## Targeted supplementary analyses (current manuscript)
+
+The primary eight-round construction remains unchanged. The following post hoc diagnostics extend the published v1.0.0 research artifact without moving the archived release tag.
+
+| Diagnostic | Result |
+|---|---|
+| Local Walsh nonlinearity, biases -2/0/+2 | a=1: 29/44/29; a=3: 23/14/23; a=5: 7/2/7 |
+| Factorial temporal diagnostic | 16 fresh keys, 32 messages, 3 weights, 2 readouts; 10,000 key-cluster bootstrap resamples |
+| Exact first-round equality expectation | 957.706 versus 908 observed (uniform cohort) |
+| Intersection of first-round survival through Y3 and R8 low-weight output sets | 258 uniform, 244 structured |
+| Corresponding-position double perturbations | 1,048,576 pairs; zero identical outputs at R8/R12/R24 |
+| NIST nominal flag expectation | 12.908 versus 17 observed; independent-indicator reference tail 0.1560 |
+
+The targeted double-perturbation screening is finite. NIST flag dependence limits the interpretation of the reference tail. The temporal factorial study characterizes the profile rather than selecting a replacement.
+
+See [S2 protocol](results/targeted/PROTOCOL.md), [frozen result fingerprints](results/targeted/S2_EXPECTED.sha256), [targeted script](experiments/targeted.py), and [reproduction instructions](docs/REPRODUCE.md#targeted-supplementary-diagnostics). The diagnostic workflow checks all eight JSON outputs against the frozen S2 fingerprints before publishing them. The original versioned release and its DOI are retained; a new archival release will follow the editorial process.
 
 ## Repository map
 

@@ -1,0 +1,62 @@
+name: Verify and publish targeted diagnostics
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/targeted-diagnostics.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: targeted-diagnostics
+  cancel-in-progress: false
+jobs:
+  reproduce:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: sha256sum -c MANIFEST.sha256
+      - run: pip install -r requirements.txt
+      - run: python tests/test_vectors.py -v
+      - run: g++ -O3 -std=c++17 -shared -fPIC experiments/engine.cpp -o experiments/engine.so
+      - run: python experiments/production.py validate
+      - name: Replay supplementary analyses
+        run: |
+          set -euo pipefail
+          for mode in local nist e1 double temporal; do
+            python experiments/targeted.py "$mode"
+          done
+          python experiments/prepare_targeted_traces.py
+          python experiments/q04.py old
+          python experiments/check_merge_theorem.py
+          python experiments/targeted.py intersection
+          cp generated/merge_traces.json generated/targeted/
+          (cd generated/targeted && sha256sum -c ../../results/targeted/S2_EXPECTED.sha256)
+      - name: Publish only hash-matched outputs
+        run: |
+          set -euo pipefail
+          cp generated/targeted/*.json results/targeted/
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          p=Path('MANIFEST.sha256')
+          rows={line[66:]:line[:64] for line in p.read_text().splitlines()}
+          for f in Path('results/targeted').glob('*.json'):
+              rows[str(f)]=hashlib.sha256(f.read_bytes()).hexdigest()
+          p.write_text(''.join(f'{rows[k]}  {k}\n' for k in sorted(rows)))
+          PY
+          sha256sum -c MANIFEST.sha256
+          git add results/targeted/*.json MANIFEST.sha256
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish verified S2 targeted diagnostic results'
+          git push origin HEAD:main

@@ -1,0 +1,7 @@
+# Targeted supplementary diagnostics (architecture frozen)
+1. Enumerate the 128 local inputs for coefficients 1, 3, 5 and each bias; exact Walsh nonlinearity, ANF degree, influence, copying probability and joint derivative.
+2. For each of the 16 uniform SAC keys, calculate exact conditional first-round equality probability over uniform 512-bit messages for all left single flips, using enumeration of the joint affine local input forms of the four affected neurons. Compare to the frozen empirical counts; no independence approximation for the neurons.
+3. Compare pair IDs for E1 and Y2/Y3 versus R8 weight <=64 on the archived 2,127 replayed pairs. These sets are fully represented by the union used in the earlier audit.
+4. Screen all corresponding-position double flips (one in each half) for the existing uniform and structured cohorts (16 keys x 128 messages x 256 flips per cohort), at R8/R12/R24. Trace all zero differences at any checkpoint to classify complete coalescence. Earlier coalescence would persist and give zero difference at R24. This is a finite targeted search, not a collision-resistance proof.
+5. Factorial a=1/3/5 x base/history readout, 16 fresh deterministic keys (two message types, existing perturbation scheme), key-cluster descriptive bootstrap (10,000 resamples). Diagnostic only, no change of profile.
+6. Compute exact binomial flag expectations by applicable sequence count, plus independent-indicator Poisson-binomial reference tails; explicitly acknowledge dependence.

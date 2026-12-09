@@ -73,3 +73,24 @@ The four-key results include 752 subtest assessments; 735 meet both nominal crit
 ## Integrity
 
 `MANIFEST.sha256` covers the committed research files. `results/array_digests.json` gives exact expected array shapes, types and content fingerprints for deterministic outputs. Timing is descriptive and environment-dependent. Run `python tests/verify_arrays.py` after regeneration; missing arrays are listed separately. The raw official results can be reproduced using the upstream software; archived aggregate data are in `results/nist/`.
+
+## Targeted supplementary diagnostics
+
+Run after installing the pinned environment and compiling the C++ engine. The reference transform remains unchanged.
+
+```bash
+for mode in local nist e1 double temporal; do
+  python experiments/targeted.py "$mode"
+done
+```
+
+The pair-set intersection uses the original trajectory audit. With full SAC and structured arrays already generated, run `python experiments/q04.py old`. Alternatively, in a clean `generated/` directory, run `python experiments/prepare_targeted_traces.py` followed by `python experiments/q04.py old` to regenerate only the reference arrays required by that audit. Do not use the shortcut to replace full production arrays. Then run:
+
+```bash
+python experiments/check_merge_theorem.py
+python experiments/targeted.py intersection
+cp generated/merge_traces.json generated/targeted/
+(cd generated/targeted && sha256sum -c ../../results/targeted/S2_EXPECTED.sha256)
+```
+
+All eight JSON results are checked against the frozen supplementary-data fingerprints. The protocol is in `results/targeted/PROTOCOL.md`. The `targeted-diagnostics.yml` workflow performs a guarded publication on main after successful checks; it does not create a release or move a tag.
