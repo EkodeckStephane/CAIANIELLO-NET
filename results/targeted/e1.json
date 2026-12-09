@@ -1,0 +1,733 @@
+{
+  "keys": [
+    {
+      "key": 0,
+      "candidates": [
+        {
+          "bit": 49,
+          "target": 49,
+          "rank": 22,
+          "hits": 379188,
+          "total": 4194304,
+          "probability": 0.09040546417236328
+        },
+        {
+          "bit": 145,
+          "target": 145,
+          "rank": 22,
+          "hits": 425736,
+          "total": 4194304,
+          "probability": 0.10150337219238281
+        },
+        {
+          "bit": 179,
+          "target": 180,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 251,
+          "target": 251,
+          "rank": 22,
+          "hits": 418554,
+          "total": 4194304,
+          "probability": 0.09979104995727539
+        }
+      ],
+      "expected": 49.35113525390625,
+      "observed": 57
+    },
+    {
+      "key": 1,
+      "candidates": [
+        {
+          "bit": 78,
+          "target": 77,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 160,
+          "target": 167,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 170,
+          "target": 171,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        },
+        {
+          "bit": 193,
+          "target": 193,
+          "rank": 22,
+          "hits": 379242,
+          "total": 4194304,
+          "probability": 0.09041833877563477
+        }
+      ],
+      "expected": 48.5716552734375,
+      "observed": 46
+    },
+    {
+      "key": 2,
+      "candidates": [
+        {
+          "bit": 23,
+          "target": 22,
+          "rank": 22,
+          "hits": 408706,
+          "total": 4194304,
+          "probability": 0.0974431037902832
+        },
+        {
+          "bit": 31,
+          "target": 38,
+          "rank": 22,
+          "hits": 417078,
+          "total": 4194304,
+          "probability": 0.09943914413452148
+        },
+        {
+          "bit": 96,
+          "target": 95,
+          "rank": 22,
+          "hits": 433026,
+          "total": 4194304,
+          "probability": 0.1032414436340332
+        },
+        {
+          "bit": 197,
+          "target": 196,
+          "rank": 22,
+          "hits": 409798,
+          "total": 4194304,
+          "probability": 0.09770345687866211
+        },
+        {
+          "bit": 204,
+          "target": 204,
+          "rank": 22,
+          "hits": 424278,
+          "total": 4194304,
+          "probability": 0.10115575790405273
+        },
+        {
+          "bit": 225,
+          "target": 226,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        },
+        {
+          "bit": 247,
+          "target": 254,
+          "rank": 22,
+          "hits": 418014,
+          "total": 4194304,
+          "probability": 0.09966230392456055
+        }
+      ],
+      "expected": 89.59759521484375,
+      "observed": 100
+    },
+    {
+      "key": 3,
+      "candidates": [
+        {
+          "bit": 71,
+          "target": 70,
+          "rank": 22,
+          "hits": 424278,
+          "total": 4194304,
+          "probability": 0.10115575790405273
+        },
+        {
+          "bit": 255,
+          "target": 0,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        }
+      ],
+      "expected": 25.91729736328125,
+      "observed": 31
+    },
+    {
+      "key": 4,
+      "candidates": [
+        {
+          "bit": 9,
+          "target": 8,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        },
+        {
+          "bit": 55,
+          "target": 55,
+          "rank": 22,
+          "hits": 417150,
+          "total": 4194304,
+          "probability": 0.0994563102722168
+        },
+        {
+          "bit": 58,
+          "target": 65,
+          "rank": 22,
+          "hits": 424278,
+          "total": 4194304,
+          "probability": 0.10115575790405273
+        },
+        {
+          "bit": 97,
+          "target": 104,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 126,
+          "target": 126,
+          "rank": 22,
+          "hits": 379242,
+          "total": 4194304,
+          "probability": 0.09041833877563477
+        },
+        {
+          "bit": 206,
+          "target": 207,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        }
+      ],
+      "expected": 73.8116455078125,
+      "observed": 61
+    },
+    {
+      "key": 5,
+      "candidates": [
+        {
+          "bit": 15,
+          "target": 14,
+          "rank": 22,
+          "hits": 379080,
+          "total": 4194304,
+          "probability": 0.09037971496582031
+        },
+        {
+          "bit": 66,
+          "target": 65,
+          "rank": 22,
+          "hits": 372460,
+          "total": 4194304,
+          "probability": 0.08880138397216797
+        },
+        {
+          "bit": 139,
+          "target": 146,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 185,
+          "target": 185,
+          "rank": 22,
+          "hits": 424278,
+          "total": 4194304,
+          "probability": 0.10115575790405273
+        },
+        {
+          "bit": 220,
+          "target": 220,
+          "rank": 22,
+          "hits": 417150,
+          "total": 4194304,
+          "probability": 0.0994563102722168
+        },
+        {
+          "bit": 253,
+          "target": 253,
+          "rank": 22,
+          "hits": 424278,
+          "total": 4194304,
+          "probability": 0.10115575790405273
+        }
+      ],
+      "expected": 73.57501220703125,
+      "observed": 67
+    },
+    {
+      "key": 6,
+      "candidates": [
+        {
+          "bit": 23,
+          "target": 22,
+          "rank": 22,
+          "hits": 416556,
+          "total": 4194304,
+          "probability": 0.09931468963623047
+        },
+        {
+          "bit": 70,
+          "target": 77,
+          "rank": 22,
+          "hits": 418014,
+          "total": 4194304,
+          "probability": 0.09966230392456055
+        },
+        {
+          "bit": 108,
+          "target": 115,
+          "rank": 22,
+          "hits": 417690,
+          "total": 4194304,
+          "probability": 0.09958505630493164
+        },
+        {
+          "bit": 214,
+          "target": 221,
+          "rank": 22,
+          "hits": 416286,
+          "total": 4194304,
+          "probability": 0.09925031661987305
+        },
+        {
+          "bit": 228,
+          "target": 229,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        }
+      ],
+      "expected": 63.88934326171875,
+      "observed": 61
+    },
+    {
+      "key": 7,
+      "candidates": [
+        {
+          "bit": 162,
+          "target": 169,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        },
+        {
+          "bit": 167,
+          "target": 166,
+          "rank": 22,
+          "hits": 417184,
+          "total": 4194304,
+          "probability": 0.09946441650390625
+        },
+        {
+          "bit": 178,
+          "target": 179,
+          "rank": 22,
+          "hits": 379080,
+          "total": 4194304,
+          "probability": 0.09037971496582031
+        },
+        {
+          "bit": 181,
+          "target": 182,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        }
+      ],
+      "expected": 50.2420654296875,
+      "observed": 39
+    },
+    {
+      "key": 8,
+      "candidates": [],
+      "expected": 0,
+      "observed": 0
+    },
+    {
+      "key": 9,
+      "candidates": [
+        {
+          "bit": 30,
+          "target": 31,
+          "rank": 22,
+          "hits": 417690,
+          "total": 4194304,
+          "probability": 0.09958505630493164
+        },
+        {
+          "bit": 76,
+          "target": 83,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 210,
+          "target": 209,
+          "rank": 22,
+          "hits": 433026,
+          "total": 4194304,
+          "probability": 0.1032414436340332
+        }
+      ],
+      "expected": 37.975341796875,
+      "observed": 45
+    },
+    {
+      "key": 10,
+      "candidates": [
+        {
+          "bit": 35,
+          "target": 35,
+          "rank": 22,
+          "hits": 418554,
+          "total": 4194304,
+          "probability": 0.09979104995727539
+        },
+        {
+          "bit": 152,
+          "target": 159,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        },
+        {
+          "bit": 156,
+          "target": 156,
+          "rank": 22,
+          "hits": 424278,
+          "total": 4194304,
+          "probability": 0.10115575790405273
+        },
+        {
+          "bit": 206,
+          "target": 213,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        }
+      ],
+      "expected": 50.26904296875,
+      "observed": 35
+    },
+    {
+      "key": 11,
+      "candidates": [
+        {
+          "bit": 36,
+          "target": 37,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        },
+        {
+          "bit": 83,
+          "target": 84,
+          "rank": 22,
+          "hits": 433026,
+          "total": 4194304,
+          "probability": 0.1032414436340332
+        },
+        {
+          "bit": 160,
+          "target": 159,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        },
+        {
+          "bit": 175,
+          "target": 182,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        }
+      ],
+      "expected": 49.77630615234375,
+      "observed": 34
+    },
+    {
+      "key": 12,
+      "candidates": [
+        {
+          "bit": 31,
+          "target": 38,
+          "rank": 22,
+          "hits": 386370,
+          "total": 4194304,
+          "probability": 0.0921177864074707
+        },
+        {
+          "bit": 38,
+          "target": 37,
+          "rank": 22,
+          "hits": 386370,
+          "total": 4194304,
+          "probability": 0.0921177864074707
+        },
+        {
+          "bit": 59,
+          "target": 58,
+          "rank": 22,
+          "hits": 386370,
+          "total": 4194304,
+          "probability": 0.0921177864074707
+        },
+        {
+          "bit": 126,
+          "target": 133,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        },
+        {
+          "bit": 165,
+          "target": 166,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        }
+      ],
+      "expected": 59.91943359375,
+      "observed": 49
+    },
+    {
+      "key": 13,
+      "candidates": [
+        {
+          "bit": 5,
+          "target": 5,
+          "rank": 22,
+          "hits": 425736,
+          "total": 4194304,
+          "probability": 0.10150337219238281
+        },
+        {
+          "bit": 14,
+          "target": 15,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        },
+        {
+          "bit": 21,
+          "target": 20,
+          "rank": 22,
+          "hits": 379220,
+          "total": 4194304,
+          "probability": 0.09041309356689453
+        },
+        {
+          "bit": 42,
+          "target": 42,
+          "rank": 22,
+          "hits": 372272,
+          "total": 4194304,
+          "probability": 0.08875656127929688
+        },
+        {
+          "bit": 99,
+          "target": 99,
+          "rank": 22,
+          "hits": 417150,
+          "total": 4194304,
+          "probability": 0.0994563102722168
+        },
+        {
+          "bit": 106,
+          "target": 107,
+          "rank": 22,
+          "hits": 416556,
+          "total": 4194304,
+          "probability": 0.09931468963623047
+        },
+        {
+          "bit": 183,
+          "target": 182,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        },
+        {
+          "bit": 235,
+          "target": 242,
+          "rank": 22,
+          "hits": 410434,
+          "total": 4194304,
+          "probability": 0.0978550910949707
+        },
+        {
+          "bit": 246,
+          "target": 246,
+          "rank": 22,
+          "hits": 393660,
+          "total": 4194304,
+          "probability": 0.0938558578491211
+        }
+      ],
+      "expected": 109.0615234375,
+      "observed": 107
+    },
+    {
+      "key": 14,
+      "candidates": [
+        {
+          "bit": 21,
+          "target": 21,
+          "rank": 22,
+          "hits": 386370,
+          "total": 4194304,
+          "probability": 0.0921177864074707
+        },
+        {
+          "bit": 100,
+          "target": 99,
+          "rank": 22,
+          "hits": 379350,
+          "total": 4194304,
+          "probability": 0.09044408798217773
+        },
+        {
+          "bit": 169,
+          "target": 170,
+          "rank": 22,
+          "hits": 417078,
+          "total": 4194304,
+          "probability": 0.09943914413452148
+        },
+        {
+          "bit": 201,
+          "target": 201,
+          "rank": 22,
+          "hits": 425736,
+          "total": 4194304,
+          "probability": 0.10150337219238281
+        },
+        {
+          "bit": 204,
+          "target": 204,
+          "rank": 22,
+          "hits": 386370,
+          "total": 4194304,
+          "probability": 0.0921177864074707
+        },
+        {
+          "bit": 225,
+          "target": 224,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        }
+      ],
+      "expected": 73.8489990234375,
+      "observed": 75
+    },
+    {
+      "key": 15,
+      "candidates": [
+        {
+          "bit": 60,
+          "target": 61,
+          "rank": 22,
+          "hits": 417690,
+          "total": 4194304,
+          "probability": 0.09958505630493164
+        },
+        {
+          "bit": 92,
+          "target": 92,
+          "rank": 22,
+          "hits": 425736,
+          "total": 4194304,
+          "probability": 0.10150337219238281
+        },
+        {
+          "bit": 214,
+          "target": 213,
+          "rank": 22,
+          "hits": 417690,
+          "total": 4194304,
+          "probability": 0.09958505630493164
+        },
+        {
+          "bit": 223,
+          "target": 222,
+          "rank": 22,
+          "hits": 425034,
+          "total": 4194304,
+          "probability": 0.10133600234985352
+        },
+        {
+          "bit": 228,
+          "target": 235,
+          "rank": 22,
+          "hits": 416556,
+          "total": 4194304,
+          "probability": 0.09931468963623047
+        },
+        {
+          "bit": 238,
+          "target": 239,
+          "rank": 22,
+          "hits": 386370,
+          "total": 4194304,
+          "probability": 0.0921177864074707
+        },
+        {
+          "bit": 240,
+          "target": 247,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        },
+        {
+          "bit": 251,
+          "target": 250,
+          "rank": 22,
+          "hits": 424980,
+          "total": 4194304,
+          "probability": 0.10132312774658203
+        }
+      ],
+      "expected": 101.8992919921875,
+      "observed": 101
+    }
+  ],
+  "expected": 957.7056884765625,
+  "observed": 908
+}

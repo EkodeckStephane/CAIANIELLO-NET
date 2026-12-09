@@ -1,0 +1,16 @@
+{
+  "sac": {
+    "through_Y3": 346,
+    "low_R8": 346,
+    "intersection": 258,
+    "first_only": 88,
+    "low_only": 88
+  },
+  "structured": {
+    "through_Y3": 377,
+    "low_R8": 331,
+    "intersection": 244,
+    "first_only": 133,
+    "low_only": 87
+  }
+}

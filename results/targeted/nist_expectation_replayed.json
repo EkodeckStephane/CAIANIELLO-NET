@@ -1,0 +1,14 @@
+{
+  "all": {
+    "n": 752,
+    "observed": 17,
+    "expected": 12.908130477922727,
+    "tail_independence": 0.15596007879332835
+  },
+  "nonoverlap": {
+    "n": 592,
+    "observed": 13,
+    "expected": 10.877429575232632,
+    "tail_independence": 0.29683444019408695
+  }
+}

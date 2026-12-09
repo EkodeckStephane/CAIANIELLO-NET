@@ -1,0 +1,101 @@
+[
+  {
+    "a": 1,
+    "b": -2,
+    "weight": 29,
+    "NL": 29,
+    "degree": 7,
+    "current": 0.234375,
+    "history": 0.234375,
+    "copy": 0.6171875,
+    "joint4": 0.875
+  },
+  {
+    "a": 1,
+    "b": 0,
+    "weight": 64,
+    "NL": 44,
+    "degree": 4,
+    "current": 0.3125,
+    "history": 0.3125,
+    "copy": 0.65625,
+    "joint4": 1.0
+  },
+  {
+    "a": 1,
+    "b": 2,
+    "weight": 99,
+    "NL": 29,
+    "degree": 7,
+    "current": 0.234375,
+    "history": 0.234375,
+    "copy": 0.6171875,
+    "joint4": 0.875
+  },
+  {
+    "a": 3,
+    "b": -2,
+    "weight": 43,
+    "NL": 23,
+    "degree": 7,
+    "current": 0.640625,
+    "history": 0.171875,
+    "copy": 0.8203125,
+    "joint4": 0.625
+  },
+  {
+    "a": 3,
+    "b": 0,
+    "weight": 64,
+    "NL": 14,
+    "degree": 6,
+    "current": 0.78125,
+    "history": 0.15625,
+    "copy": 0.890625,
+    "joint4": 0.75
+  },
+  {
+    "a": 3,
+    "b": 2,
+    "weight": 85,
+    "NL": 23,
+    "degree": 7,
+    "current": 0.640625,
+    "history": 0.171875,
+    "copy": 0.8203125,
+    "joint4": 0.625
+  },
+  {
+    "a": 5,
+    "b": -2,
+    "weight": 57,
+    "NL": 7,
+    "degree": 7,
+    "current": 0.890625,
+    "history": 0.078125,
+    "copy": 0.9453125,
+    "joint4": 0.375
+  },
+  {
+    "a": 5,
+    "b": 0,
+    "weight": 64,
+    "NL": 2,
+    "degree": 6,
+    "current": 0.96875,
+    "history": 0.03125,
+    "copy": 0.984375,
+    "joint4": 0.25
+  },
+  {
+    "a": 5,
+    "b": 2,
+    "weight": 71,
+    "NL": 7,
+    "degree": 7,
+    "current": 0.890625,
+    "history": 0.078125,
+    "copy": 0.9453125,
+    "joint4": 0.375
+  }
+]
