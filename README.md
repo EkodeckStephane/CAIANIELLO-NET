@@ -27,7 +27,7 @@ Expected zero-key/zero-message output at R8: `56b94d9ddb567351bd0ed483b10f8159e3
 | `results/` | Frozen summaries, raw-array checksums, NIST per-subtest assessments and stream fingerprints |
 | `docs/` | Complete specification, protocol, and instructions |
 
-See [reproduction instructions](docs/REPRODUCE.md) and [the exact specification](docs/SPECIFICATION.md). Large raw arrays and 400 million output bits can be regenerated from deterministic fixtures. Archive metadata and elapsed time may differ; compare raw-array contents and stream hashes. The official NIST software is obtained directly from NIST; the upstream ZIP is not redistributed here. The historical editorial records, private reports and authorship forms are excluded from this research repository.
+See [reproduction instructions](docs/REPRODUCE.md) and [the exact specification](docs/SPECIFICATION.md). The expanded manuscript figures and per-key tables are regenerated with `experiments/paper_figures.py`; the controlled temporal-sensitivity experiment is replayed with `experiments/temporal_sensitivity.py`. Large raw arrays and 400 million output bits can be regenerated from deterministic fixtures. Archive metadata and elapsed time may differ; compare raw-array contents and stream hashes. The official NIST software is obtained directly from NIST; the upstream ZIP is not redistributed here. The historical editorial records, private reports and authorship forms are excluded from this research repository.
 
 ## Citation
 

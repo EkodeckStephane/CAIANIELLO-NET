@@ -2,7 +2,7 @@ from pathlib import Path
 import numpy as np,json,matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-root=Path(__file__).resolve().parents[1];out=root/'results';fig=root/'figures';fig.mkdir(exist_ok=True)
+root=Path(__file__).resolve().parents[1];out=root/'generated';fig=out/'figures';fig.mkdir(exist_ok=True)
 labels=['D-Seed','Frozen history','Shallow history','Nonlinear recurrent','Memoryless','Parity recurrent']
 for kind in ['sac','key']:
  c=np.load(out/f'{kind}_pooled.npz')['counts']/2048

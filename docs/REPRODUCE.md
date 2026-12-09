@@ -30,6 +30,17 @@ python experiments/check_merge_theorem.py
 
 The fresh cohort uses 8 keys, 16 messages per key and 64 sampled bit pairs/message. The public summary rerun checks separation from the public cohorts and vectors; historical private checkpoint overlap was separately audited in the frozen results. Conditional internal-state interventions are distinct from admissible message cubes.
 
+## Paper figures, expanded tables, and controlled temporal sensitivity
+
+After generating the Q03 message and key cohorts and running `experiments/summarize.py`, run:
+
+```sh
+python experiments/paper_figures.py
+python experiments/temporal_sensitivity.py
+```
+
+The figure script reconstructs the 14 numerical figures (including all 32 individual R8 matrices), plus `generated/paper/per_key.csv` with 96 per-key/checkpoint rows. The architecture schematic is drawn from the mathematical specification in the manuscript. Runtime and coalescence plots use the frozen numerical summaries; regenerate those summaries first if measuring a new environment. The temporal-sensitivity script replays the eight confirmation keys for the controlled current-weight/readout experiment, checks 49,152 local truth-table evaluations and 3,072 conditional derivative contexts, and compares 336 aggregated values to the frozen results. These controls characterize the proposed profile and leave it unchanged.
+
 ## Full-width SPN comparator
 
 ```sh
