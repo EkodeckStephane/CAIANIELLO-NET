@@ -2,6 +2,7 @@
 
 **A Reproducible Binary Recurrent Neural Architecture for Exploratory Keyed Compression**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25010287.svg)](https://doi.org/10.5281/zenodo.25010287)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Linux reproducibility](https://github.com/EkodeckStephane/CAIANIELLO-NET/actions/workflows/replay.yml/badge.svg)](https://github.com/EkodeckStephane/CAIANIELLO-NET/actions/workflows/replay.yml)
 [![Release](https://img.shields.io/github/v/release/EkodeckStephane/CAIANIELLO-NET)](https://github.com/EkodeckStephane/CAIANIELLO-NET/releases)
@@ -295,11 +296,11 @@ CAIANIELLO-NET is an exploratory compression heuristic for research into binary 
 
 ## Versioning, archiving and citation
 
-The software release [v1.0.0](https://github.com/EkodeckStephane/CAIANIELLO-NET/releases/tag/v1.0.0) corresponds to the eight-round reference profile and the extended comparison checkpoints presented in the study. The tagged source archive and manifest are the reproducibility reference. Use the version-specific Zenodo DOI once issued; a DOI has not yet been assigned in this repository. The software citation metadata is in [CITATION.cff](CITATION.cff). The associated manuscript is under editorial consideration.
+The software release [v1.0.0](https://github.com/EkodeckStephane/CAIANIELLO-NET/releases/tag/v1.0.0) corresponds to the eight-round reference profile and the extended comparison checkpoints presented in the study. The tagged source archive and manifest are the reproducibility reference. Archive identifier for this release: [10.5281/zenodo.25010287](https://doi.org/10.5281/zenodo.25010287). Cite this DOI and the release tag when reporting reproduced results. The software citation metadata is in [CITATION.cff](CITATION.cff). The associated manuscript is under editorial consideration.
 
-Provisional software citation:
+Software citation:
 
-> CAIANIELLO-NET: A Reproducible Binary Recurrent Neural Architecture for Exploratory Keyed Compression. Version 1.0.0 (2026). GitHub. https://github.com/EkodeckStephane/CAIANIELLO-NET/releases/tag/v1.0.0
+> CAIANIELLO-NET: A Reproducible Binary Recurrent Neural Architecture for Exploratory Keyed Compression. Version 1.0.0 (2026). Zenodo. https://doi.org/10.5281/zenodo.25010287
 
 See [NIST SP 800-22 Rev. 1a](https://doi.org/10.6028/NIST.SP.800-22r1a) for statistical test definitions and [Caianiello (1961)](https://doi.org/10.1016/0022-5193(61)90046-7) for the historical neuronal equations.
 
