@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+generated/
+nist/sts-2.1.2/
+nist/K[0-3]_*/
+nist/aggregated/
+nist/key_*_pvalues.json
+nist/summary.json
+nist/per_subtest.csv
+nist/validation.json
+experiments/spn/*.npz
+experiments/spn/*_reproduced.json
+experiments/spn/runtime_final.json

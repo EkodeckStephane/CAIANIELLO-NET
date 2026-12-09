@@ -1,0 +1,338 @@
+[
+  {
+    "fixture": "pi",
+    "test": "Frequency",
+    "expected_2010": 0.578211,
+    "observed": 0.5782108547724232,
+    "abs_error": 1.4522757685320187e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "BlockFrequency",
+    "expected_2010": 0.380615,
+    "observed": 0.3806151975768745,
+    "abs_error": 1.9757687452770512e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "CumulativeSums/forward",
+    "expected_2010": 0.628308,
+    "observed": 0.62830808537659,
+    "abs_error": 8.537659001994768e-08
+  },
+  {
+    "fixture": "pi",
+    "test": "CumulativeSums/reverse",
+    "expected_2010": 0.663369,
+    "observed": 0.6633686090204554,
+    "abs_error": 3.9097954462885554e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "Runs",
+    "expected_2010": 0.419268,
+    "observed": 0.41926842044315493,
+    "abs_error": 4.2044315495815e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "LongestRun",
+    "expected_2010": 0.02439,
+    "observed": 0.024389698533896585,
+    "abs_error": 3.0146610341397206e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "Rank",
+    "expected_2010": 0.083553,
+    "observed": 0.08355314410059081,
+    "abs_error": 1.441005908070503e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "SpectralDFT",
+    "expected_2010": 0.010186,
+    "observed": 0.010185826152692532,
+    "abs_error": 1.7384730746812516e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "NonOverlappingTemplate/000000001",
+    "expected_2010": 0.165757,
+    "observed": 0.1657574574552244,
+    "abs_error": 4.574552244229757e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "OverlappingTemplate",
+    "expected_2010": 0.296897,
+    "observed": 0.2968971234000898,
+    "abs_error": 1.234000897576415e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "Universal",
+    "expected_2010": 0.669012,
+    "observed": 0.669012438062546,
+    "abs_error": 4.380625459043941e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "ApproximateEntropy",
+    "expected_2010": 0.361595,
+    "observed": 0.3615949318019925,
+    "abs_error": 6.819800751900473e-08
+  },
+  {
+    "fixture": "pi",
+    "test": "RandomExcursions/+1",
+    "expected_2010": 0.844143,
+    "observed": 0.8441431008178453,
+    "abs_error": 1.0081784529436533e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "RandomExcursionsVariant/-1",
+    "expected_2010": 0.760966,
+    "observed": 0.7609663253045831,
+    "abs_error": 3.2530458304869114e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "LinearComplexity",
+    "expected_2010": 0.255475,
+    "observed": 0.2554745740659604,
+    "abs_error": 4.2593403959401144e-07
+  },
+  {
+    "fixture": "pi",
+    "test": "Serial/delta1",
+    "expected_2010": 0.143005,
+    "observed": 0.143005239581641,
+    "abs_error": 2.395816409983542e-07
+  },
+  {
+    "fixture": "e",
+    "test": "Frequency",
+    "expected_2010": 0.953749,
+    "observed": 0.9537486285283232,
+    "abs_error": 3.714716767522219e-07
+  },
+  {
+    "fixture": "e",
+    "test": "BlockFrequency",
+    "expected_2010": 0.211072,
+    "observed": 0.21107154370164066,
+    "abs_error": 4.5629835934701823e-07
+  },
+  {
+    "fixture": "e",
+    "test": "CumulativeSums/forward",
+    "expected_2010": 0.669887,
+    "observed": 0.6698864641681423,
+    "abs_error": 5.358318576620391e-07
+  },
+  {
+    "fixture": "e",
+    "test": "CumulativeSums/reverse",
+    "expected_2010": 0.724266,
+    "observed": 0.7242653099698069,
+    "abs_error": 6.900301930956587e-07
+  },
+  {
+    "fixture": "e",
+    "test": "Runs",
+    "expected_2010": 0.561917,
+    "observed": 0.5619168850302545,
+    "abs_error": 1.149697455016252e-07
+  },
+  {
+    "fixture": "e",
+    "test": "LongestRun",
+    "expected_2010": 0.718945,
+    "observed": 0.7189453298987654,
+    "abs_error": 3.298987654165586e-07
+  },
+  {
+    "fixture": "e",
+    "test": "Rank",
+    "expected_2010": 0.306156,
+    "observed": 0.306155839634727,
+    "abs_error": 1.603652730053362e-07
+  },
+  {
+    "fixture": "e",
+    "test": "SpectralDFT",
+    "expected_2010": 0.847187,
+    "observed": 0.8471867050687718,
+    "abs_error": 2.949312282174432e-07
+  },
+  {
+    "fixture": "e",
+    "test": "NonOverlappingTemplate/000000001",
+    "expected_2010": 0.07879,
+    "observed": 0.07879013267666335,
+    "abs_error": 1.3267666335026185e-07
+  },
+  {
+    "fixture": "e",
+    "test": "OverlappingTemplate",
+    "expected_2010": 0.110434,
+    "observed": 0.11043368541387567,
+    "abs_error": 3.145861243308845e-07
+  },
+  {
+    "fixture": "e",
+    "test": "Universal",
+    "expected_2010": 0.282568,
+    "observed": 0.282567947825744,
+    "abs_error": 5.217425597114911e-08
+  },
+  {
+    "fixture": "e",
+    "test": "ApproximateEntropy",
+    "expected_2010": 0.700073,
+    "observed": 0.700073388598709,
+    "abs_error": 3.885987091001297e-07
+  },
+  {
+    "fixture": "e",
+    "test": "RandomExcursions/+1",
+    "expected_2010": 0.786868,
+    "observed": 0.7868679051783156,
+    "abs_error": 9.482168439323146e-08
+  },
+  {
+    "fixture": "e",
+    "test": "RandomExcursionsVariant/-1",
+    "expected_2010": 0.826009,
+    "observed": 0.8260090128330382,
+    "abs_error": 1.2833038187665124e-08
+  },
+  {
+    "fixture": "e",
+    "test": "LinearComplexity",
+    "expected_2010": 0.826335,
+    "observed": 0.8263347704038304,
+    "abs_error": 2.295961696319182e-07
+  },
+  {
+    "fixture": "e",
+    "test": "Serial/delta1",
+    "expected_2010": 0.766182,
+    "observed": 0.766181646833394,
+    "abs_error": 3.53166606070765e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "Frequency",
+    "expected_2010": 0.811881,
+    "observed": 0.8118810942023881,
+    "abs_error": 9.420238811230774e-08
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "BlockFrequency",
+    "expected_2010": 0.833222,
+    "observed": 0.8332220460303049,
+    "abs_error": 4.6030304901023555e-08
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "CumulativeSums/forward",
+    "expected_2010": 0.879009,
+    "observed": 0.8790085464523087,
+    "abs_error": 4.535476912925773e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "CumulativeSums/reverse",
+    "expected_2010": 0.957206,
+    "observed": 0.9572064271927138,
+    "abs_error": 4.27192713758906e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "Runs",
+    "expected_2010": 0.313427,
+    "observed": 0.3134272425127038,
+    "abs_error": 2.425127038074848e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "LongestRun",
+    "expected_2010": 0.012117,
+    "observed": 0.012116599153050769,
+    "abs_error": 4.008469492305933e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "Rank",
+    "expected_2010": 0.82381,
+    "observed": 0.8238102172132302,
+    "abs_error": 2.1721323018031313e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "SpectralDFT",
+    "expected_2010": 0.581909,
+    "observed": 0.5819094438689294,
+    "abs_error": 4.438689293895237e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "NonOverlappingTemplate/000000001",
+    "expected_2010": 0.569461,
+    "observed": 0.5694611715620191,
+    "abs_error": 1.7156201914669822e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "OverlappingTemplate",
+    "expected_2010": 0.791982,
+    "observed": 0.7919815112717739,
+    "abs_error": 4.887282261112347e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "Universal",
+    "expected_2010": 0.130805,
+    "observed": 0.13080497183297105,
+    "abs_error": 2.8167028959247276e-08
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "ApproximateEntropy",
+    "expected_2010": 0.88474,
+    "observed": 0.8847401241168593,
+    "abs_error": 1.2411685934576866e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "RandomExcursions/+1",
+    "expected_2010": 0.216235,
+    "observed": 0.21623513144581677,
+    "abs_error": 1.3144581675894607e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "RandomExcursionsVariant/-1",
+    "expected_2010": 0.566118,
+    "observed": 0.5661182821253579,
+    "abs_error": 2.821253578533245e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "LinearComplexity",
+    "expected_2010": 0.317127,
+    "observed": 0.31712684089135,
+    "abs_error": 1.5910864997747964e-07
+  },
+  {
+    "fixture": "sqrt2",
+    "test": "Serial/delta1",
+    "expected_2010": 0.861925,
+    "observed": 0.8619245885441598,
+    "abs_error": 4.1145584028789983e-07
+  }
+]

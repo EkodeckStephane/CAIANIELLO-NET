@@ -1,0 +1,3882 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "checks": 49152,
+  "medians_ms": {
+    "D1_base_R8": 10.927048,
+    "D1_base_R12": 14.736225,
+    "D1_history_R8": 11.162252,
+    "D1_history_R12": 14.769957,
+    "D3_base_R8": 10.785344,
+    "D3_base_R12": 14.556433,
+    "D3_history_R8": 11.115593,
+    "D3_history_R12": 15.086103,
+    "shallow1_base_R8": 9.645444,
+    "shallow1_base_R12": 13.868727,
+    "shallow1_history_R8": 10.064075,
+    "shallow1_history_R12": 13.630416,
+    "shallow3_base_R8": 9.466604,
+    "shallow3_base_R12": 13.529504,
+    "shallow3_history_R8": 9.528778,
+    "shallow3_history_R12": 14.024722,
+    "nonlinear_base_R8": 10.684111,
+    "nonlinear_base_R12": 14.809196,
+    "nonlinear_history_R8": 10.976142,
+    "nonlinear_history_R12": 14.608001,
+    "parity_base_R8": 10.530811,
+    "parity_base_R12": 14.366307,
+    "parity_history_R8": 10.866937,
+    "parity_history_R12": 14.73999,
+    "memoryless3_base_R8": 8.228175,
+    "memoryless3_base_R12": 12.793764,
+    "memoryless3_history_R8": 8.681659,
+    "memoryless3_history_R12": 12.713854,
+    "LUT1_base_R8": 10.997715,
+    "LUT1_base_R12": 14.572808,
+    "LUT1_history_R8": 11.12864,
+    "LUT1_history_R12": 14.826371
+  },
+  "raw": [
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.551661
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.838243
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.659397
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.300201
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.736495
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.928922
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.595203
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 11.705471
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.281413
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.334441
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 17.208496
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 12.365858
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 12.053627
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.949977
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.365947
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.346409
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.816491
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.950681
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.026062
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 17.833579
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.010899
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.018171
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 16.172862
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.633333
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.248455
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.77203
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.685363
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 14.011652
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.539548
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.006883
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.836336
+    },
+    {
+      "key": 0,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.250497
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.292101
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.162252
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.254518
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.004954
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.392896
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 20.842769
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 14.933612
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.413059
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.065925
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.635297
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.605142
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.978656
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.629675
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.45208
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.456975
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.448716
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 7.944256
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.245059
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.42822
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.009027
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.748077
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.804703
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.983499
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.870164
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.776666
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.683285
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.635949
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.968699
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.190199
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.493528
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.071538
+    },
+    {
+      "key": 0,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.608001
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.381466
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.776269
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.431135
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.127456
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.82284
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.015957
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.779791
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.262054
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.486658
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 18.474516
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.12864
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.711498
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.922953
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.927048
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.618482
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.639083
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.276572
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.971862
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.183264
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 17.026942
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.883406
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.681368
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 16.59514
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.730506
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.793764
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.167969
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.736225
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.166661
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.82672
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.113097
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.050054
+    },
+    {
+      "key": 0,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.334414
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.115593
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.497098
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.099552
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.161462
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.45863
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.163551
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.145033
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.042239
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.736686
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.164736
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.582873
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.7988
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.212046
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.140768
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.053649
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.501826
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.123728
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.559029
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.940656
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.366307
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.393681
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.630937
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.244856
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.859176
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 13.699536
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 17.510832
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.731701
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.46832
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.901754
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.118488
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.755729
+    },
+    {
+      "key": 0,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.277716
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.49428
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.981414
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.189976
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.15
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.992185
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.121357
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 19.218548
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.514432
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.38694
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.826237
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.440196
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.875794
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.612407
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.272184
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.995149
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.21629
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 18.897523
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.003625
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.030267
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.648166
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.422717
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.050905
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.40937
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.763189
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.6571
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.547934
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.2354
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.255388
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.827496
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.902785
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.637538
+    },
+    {
+      "key": 0,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 15.642944
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.484028
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.748507
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.654349
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.196713
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.571757
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.623339
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.21067
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.929082
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.650239
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.883114
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 16.8932
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.676289
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.629471
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.868439
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.940818
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.724397
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.403256
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.193957
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.399449
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.864344
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.681659
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.601213
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.765167
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.851478
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.502098
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.212997
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.064075
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.562047
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.330555
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.086103
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.484007
+    },
+    {
+      "key": 1,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 16.929093
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 16.270811
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.532315
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.798188
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.544995
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.036939
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.713854
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.654005
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.636675
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.595046
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.674758
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.980944
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.154862
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.680485
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.162319
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.33946
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.997014
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.178456
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.780096
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.210678
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.587459
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.516057
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.076736
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 12.16128
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.225857
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.597105
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.240244
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.522961
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.416601
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.028378
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 12.036251
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.396245
+    },
+    {
+      "key": 1,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.042127
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.414692
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.307754
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.630218
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.824026
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.655844
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.205374
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.338098
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.006928
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.454224
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.862749
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.189642
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.717297
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.074936
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.684111
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.657998
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.870371
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.750887
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.55011
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.399886
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 13.464787
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.211273
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.640565
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.155576
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.763926
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.430384
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.574206
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.962982
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 7.930976
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.003574
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.529504
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.955686
+    },
+    {
+      "key": 1,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.34344
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.511306
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.139463
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.000448
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.330086
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.337107
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.78544
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.443693
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.488885
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.091936
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.14385
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.162182
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.568028
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.574013
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.477113
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.609484
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.574915
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.813696
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.809196
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.774043
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 16.426296
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.082492
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.633467
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.522361
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.990726
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.582763
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.164386
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.941709
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.759062
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.959426
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.890567
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.528778
+    },
+    {
+      "key": 1,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.638547
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.507405
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.523234
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.498788
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.321699
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.530811
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.866937
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.986438
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.986162
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.92825
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.240957
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.307167
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 19.241042
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.466604
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.711763
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.479382
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.205543
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.664986
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 15.221697
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.318786
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.532912
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 12.031263
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.22017
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.842847
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.586904
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.407207
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.52766
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.785344
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.684473
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.228175
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.958732
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.5409
+    },
+    {
+      "key": 1,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.728218
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.650305
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.066768
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 16.623122
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.447555
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.275583
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.555096
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.976142
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.01803
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.387018
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.189287
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.115188
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.245787
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.596294
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.938275
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.949452
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.24833
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.906547
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.868727
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.356255
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.169079
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.525827
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.344939
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.28577
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.024722
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.921205
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.997715
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.111327
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.46087
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.098904
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.959256
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.023374
+    },
+    {
+      "key": 2,
+      "rep": 0,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.282618
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.379693
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.005194
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.645444
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.608706
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.313212
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.779716
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.64006
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.295955
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.660251
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.304209
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.684742
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.572808
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.699202
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.111344
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 7.811948
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 14.364393
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.732777
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.73999
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.412201
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.191633
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.469803
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.783977
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 15.177882
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.947638
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.369993
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.782749
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.411491
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.821335
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.104964
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.815676
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.757278
+    },
+    {
+      "key": 2,
+      "rep": 1,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.418686
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.826371
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.058128
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 11.0083
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.767948
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.511761
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.132945
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.251954
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.769957
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.38395
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.597971
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.630416
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.7362
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.389788
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.886403
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.293938
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 11.030944
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.43957
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.349022
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.059241
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 17.168429
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 12.60541
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.469562
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.671222
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.7231
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.430228
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.130942
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.893053
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.913243
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.841996
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.097531
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.005097
+    },
+    {
+      "key": 2,
+      "rep": 2,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.490949
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.790399
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.878191
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.507023
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.636789
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 13.948055
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.379763
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.235394
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.091431
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.870169
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.421735
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.218809
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.091449
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.188202
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 11.649527
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.545412
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.071482
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 12.959884
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.289429
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.695516
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 11.885544
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.970405
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.854254
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.214248
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.776497
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.254984
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.47882
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.02244
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.441745
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.074507
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.783969
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 8.996855
+    },
+    {
+      "key": 2,
+      "rep": 3,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.087757
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.220282
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 8.101183
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.591632
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.123981
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 11.636568
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.808025
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.211217
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.128298
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.094426
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.08387
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.717168
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.81816
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.451249
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.248304
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 14.556433
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.084813
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.022684
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 10.227963
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.438621
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "nonlinear",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.065192
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.455297
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 9.036625
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.448606
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "LUT1",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 14.085603
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.326172
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "D1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 10.530589
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow1",
+      "readout": "history",
+      "rounds": 8,
+      "ms": 9.283949
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "parity",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 13.800553
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "base",
+      "rounds": 8,
+      "ms": 7.818427
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 13.019314
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "memoryless3",
+      "readout": "history",
+      "rounds": 12,
+      "ms": 11.92335
+    },
+    {
+      "key": 2,
+      "rep": 4,
+      "mode": "shallow3",
+      "readout": "base",
+      "rounds": 12,
+      "ms": 12.904741
+    }
+  ]
+}

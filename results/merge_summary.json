@@ -1,0 +1,196 @@
+{
+  "sac": {
+    "perturbations": 1048576,
+    "first_cancel": 908,
+    "merge_R5": 230,
+    "merge_other": 0,
+    "low_R8": 346,
+    "weight3_R8": 230,
+    "by_key": [
+      {
+        "key": 0,
+        "cancel": 57,
+        "merge": 29
+      },
+      {
+        "key": 1,
+        "cancel": 46,
+        "merge": 10
+      },
+      {
+        "key": 2,
+        "cancel": 100,
+        "merge": 23
+      },
+      {
+        "key": 3,
+        "cancel": 31,
+        "merge": 6
+      },
+      {
+        "key": 4,
+        "cancel": 61,
+        "merge": 15
+      },
+      {
+        "key": 5,
+        "cancel": 67,
+        "merge": 23
+      },
+      {
+        "key": 6,
+        "cancel": 61,
+        "merge": 15
+      },
+      {
+        "key": 7,
+        "cancel": 39,
+        "merge": 10
+      },
+      {
+        "key": 8,
+        "cancel": 0,
+        "merge": 0
+      },
+      {
+        "key": 9,
+        "cancel": 45,
+        "merge": 7
+      },
+      {
+        "key": 10,
+        "cancel": 35,
+        "merge": 7
+      },
+      {
+        "key": 11,
+        "cancel": 34,
+        "merge": 5
+      },
+      {
+        "key": 12,
+        "cancel": 49,
+        "merge": 14
+      },
+      {
+        "key": 13,
+        "cancel": 107,
+        "merge": 27
+      },
+      {
+        "key": 14,
+        "cancel": 75,
+        "merge": 21
+      },
+      {
+        "key": 15,
+        "cancel": 101,
+        "merge": 18
+      }
+    ],
+    "survival_equal_y": [
+      908,
+      464,
+      346,
+      268,
+      230
+    ]
+  },
+  "structured": {
+    "perturbations": 1048576,
+    "first_cancel": 1049,
+    "merge_R5": 222,
+    "merge_other": 2,
+    "low_R8": 331,
+    "weight3_R8": 224,
+    "by_key": [
+      {
+        "key": 0,
+        "cancel": 0,
+        "merge": 0
+      },
+      {
+        "key": 1,
+        "cancel": 169,
+        "merge": 63
+      },
+      {
+        "key": 2,
+        "cancel": 7,
+        "merge": 3
+      },
+      {
+        "key": 3,
+        "cancel": 37,
+        "merge": 2
+      },
+      {
+        "key": 4,
+        "cancel": 90,
+        "merge": 8
+      },
+      {
+        "key": 5,
+        "cancel": 25,
+        "merge": 6
+      },
+      {
+        "key": 6,
+        "cancel": 92,
+        "merge": 15
+      },
+      {
+        "key": 7,
+        "cancel": 87,
+        "merge": 46
+      },
+      {
+        "key": 8,
+        "cancel": 22,
+        "merge": 2
+      },
+      {
+        "key": 9,
+        "cancel": 24,
+        "merge": 8
+      },
+      {
+        "key": 10,
+        "cancel": 102,
+        "merge": 11
+      },
+      {
+        "key": 11,
+        "cancel": 155,
+        "merge": 21
+      },
+      {
+        "key": 12,
+        "cancel": 77,
+        "merge": 31
+      },
+      {
+        "key": 13,
+        "cancel": 5,
+        "merge": 0
+      },
+      {
+        "key": 14,
+        "cancel": 69,
+        "merge": 0
+      },
+      {
+        "key": 15,
+        "cancel": 88,
+        "merge": 6
+      }
+    ],
+    "survival_equal_y": [
+      1049,
+      537,
+      377,
+      253,
+      222
+    ]
+  }
+}
