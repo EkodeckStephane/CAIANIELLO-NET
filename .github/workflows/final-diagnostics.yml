@@ -1,0 +1,56 @@
+name: Verify final diagnostic evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/final-diagnostics.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: final-diagnostics
+  cancel-in-progress: false
+jobs:
+  reproduce:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: sha256sum -c MANIFEST.sha256
+      - run: pip install -r requirements.txt
+      - run: python tests/test_vectors.py -v
+      - run: g++ -O3 -std=c++17 -shared -fPIC experiments/engine.cpp -o experiments/engine.so
+      - run: python experiments/production.py validate
+      - name: Replay and verify all five numerical files
+        run: |
+          set -euo pipefail
+          python experiments/final_diagnostics.py
+          python experiments/coefficient_contrasts.py
+          (cd generated/final_diagnostics && sha256sum -c ../../results/final_diagnostics/EXPECTED.sha256)
+      - name: Publish verified outputs on main (no release)
+        run: |
+          set -euo pipefail
+          cp generated/final_diagnostics/*.json results/final_diagnostics/
+          python - <<'PY2'
+          import hashlib
+          from pathlib import Path
+          p=Path('MANIFEST.sha256')
+          rows={line[66:]:line[:64] for line in p.read_text().splitlines()}
+          for f in Path('results/final_diagnostics').glob('*.json'):
+              rows[str(f)]=hashlib.sha256(f.read_bytes()).hexdigest()
+          p.write_text(''.join(f'{rows[k]}  {k}\n' for k in sorted(rows)))
+          PY2
+          sha256sum -c MANIFEST.sha256
+          git add results/final_diagnostics/*.json MANIFEST.sha256
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish verified matched-neuron and stratified diagnostics'
+          git push origin HEAD:main

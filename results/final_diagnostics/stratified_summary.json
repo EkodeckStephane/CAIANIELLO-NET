@@ -1,0 +1,242 @@
+[
+  {
+    "cohort": "sac",
+    "weight": 2,
+    "pairs": 65536,
+    "minimum": [
+      95,
+      92,
+      95
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 4,
+    "pairs": 65536,
+    "minimum": [
+      95,
+      94,
+      93
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 8,
+    "pairs": 65536,
+    "minimum": [
+      92,
+      96,
+      95
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 16,
+    "pairs": 65536,
+    "minimum": [
+      96,
+      95,
+      91
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 32,
+    "pairs": 65536,
+    "minimum": [
+      96,
+      94,
+      93
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 64,
+    "pairs": 65536,
+    "minimum": [
+      93,
+      93,
+      94
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 128,
+    "pairs": 65536,
+    "minimum": [
+      94,
+      93,
+      95
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "sac",
+    "weight": 256,
+    "pairs": 2048,
+    "minimum": [
+      100,
+      103,
+      102
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 2,
+    "pairs": 65536,
+    "minimum": [
+      97,
+      90,
+      93
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 4,
+    "pairs": 65536,
+    "minimum": [
+      96,
+      93,
+      94
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 8,
+    "pairs": 65536,
+    "minimum": [
+      90,
+      95,
+      91
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 16,
+    "pairs": 65536,
+    "minimum": [
+      92,
+      94,
+      96
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 32,
+    "pairs": 65536,
+    "minimum": [
+      90,
+      96,
+      95
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 64,
+    "pairs": 65536,
+    "minimum": [
+      94,
+      96,
+      92
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 128,
+    "pairs": 65536,
+    "minimum": [
+      95,
+      93,
+      91
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "cohort": "structured",
+    "weight": 256,
+    "pairs": 2048,
+    "minimum": [
+      101,
+      101,
+      104
+    ],
+    "zero": [
+      0,
+      0,
+      0
+    ]
+  }
+]

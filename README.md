@@ -17,6 +17,7 @@ Research software and reproducibility package for CAIANIELLO-NET, version 1.0.0.
 - [Experimental design](#experimental-design)
 - [Principal results](#principal-results)
 - [Targeted supplementary analyses](#targeted-supplementary-analyses-current-manuscript)
+- [Final matched-neuron and trajectory diagnostics](#final-matched-neuron-and-trajectory-diagnostics)
 - [Repository map](#repository-map)
 - [Installation and quick start](#installation-and-quick-start)
 - [Full reproduction](#full-reproduction)
@@ -159,6 +160,14 @@ The primary eight-round construction remains unchanged. The following post hoc d
 The targeted double-perturbation screening is finite. NIST flag dependence limits the interpretation of the reference tail. The temporal factorial study characterizes the profile rather than selecting a replacement.
 
 See [S2 protocol](results/targeted/PROTOCOL.md), [frozen result fingerprints](results/targeted/S2_EXPECTED.sha256), [targeted script](experiments/targeted.py), and [reproduction instructions](docs/REPRODUCE.md#targeted-supplementary-diagnostics). The diagnostic workflow checks seven deterministic JSON outputs byte-for-byte and verifies the NIST expectation counts exactly and floating-point quantities within absolute tolerance 1e-12. The original NIST JSON is preserved and the independently replayed values are published separately; all eight original S2 fingerprints are checked before publication. The original versioned release and its DOI are retained; a new archival release will follow the editorial process.
+
+## Final matched-neuron and trajectory diagnostics
+
+The reference architecture is unchanged. Post hoc matched replacements on 16 new key clusters compare the threshold, a copy of the current drive, XOR, two independently permuted balance-matched seven-input LUTs, and the earlier controls at R2/R4/R6/R8/R12/R24. Copy and parity have identically zero higher-order message derivatives at fixed key; first-order weight deviations nevertheless approach the independent fair-vector reference of 2.4909555%. At R8 the reference order-1/2/4 errors are 2.511/2.612/2.415%; Frozen gives 2.502/26.770/49.824%. Other nonlinear rules attain comparable or better global errors. Paired key-cluster intervals distinguish nonlinear processing and history renewal from general first-order diffusion.
+
+The equal-half trajectory extension samples eight additional half-mask weights across the two original cohorts: 921,600 pairs, zero identical outputs at R8/R12/R24. The two screens total 1,970,176 pairs. These are finite-sample observations. A separate paired contrast of coefficients 3 and 5 reuses the original factorial data.
+
+See the [protocol](results/final_diagnostics/PROTOCOL.md), [control results](results/final_diagnostics/controls_summary.json), [stratified results](results/final_diagnostics/stratified_summary.json), [paired coefficient contrasts](results/final_diagnostics/coefficient_contrasts.json) and [reproduction instructions](docs/REPRODUCE.md#final-matched-neuron-and-stratified-diagnostics). The dedicated workflow regenerates the five numerical files and verifies their fingerprints before publication. No new release or tag change is intended.
 
 ## Repository map
 

@@ -95,3 +95,15 @@ python experiments/verify_targeted_nist.py
 ```
 
 Seven deterministic JSON results must agree byte-for-byte. For the NIST expectation the counts must agree exactly and floating-point values within absolute tolerance 1e-12, accounting for library/platform arithmetic. The original NIST expectation file is then copied into the output set for the eight-file fingerprint check, while the independently replayed values are preserved separately. The protocol is in `results/targeted/PROTOCOL.md`. The `targeted-diagnostics.yml` workflow performs a guarded publication on main after successful checks; it does not create a release or move a tag.
+
+## Final matched-neuron and stratified diagnostics
+
+After installing the pinned requirements and building the reference C++ engine, run from the repository root:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python experiments/final_diagnostics.py
+python experiments/coefficient_contrasts.py
+(cd generated/final_diagnostics && sha256sum -c ../../results/final_diagnostics/EXPECTED.sha256)
+```
+
+The matched-neuron script validates the reference baseline against the scalar implementation, checks the affine-control higher-order derivatives and generates per-key/message/checkpoint rows plus paired bootstrap summaries. The stratified screen retains checkpoint histograms and minima by cohort, key and half-mask weight. The coefficient contrast uses the committed S2 temporal rows. The five frozen result fingerprints are listed in `results/final_diagnostics/EXPECTED.sha256`. All diagnostics are post hoc; the reference mapping and original archival release remain unchanged.
